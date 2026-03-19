@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fuel Day Checker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>⛽ Fuel Day</h1>
+<p class="subtitle">Check your refueling eligibility</p>
+
+<input
+id="plate"
+type="text"
+placeholder="Enter vehicle plate (e.g. CBS 8627)"
+>
+
+<select id="vehicle">
+<option value="car">Car (15L/week)</option>
+<option value="bike">Bike (5L/week)</option>
+</select>
+
+<p class="question">Have you already refueled this week?</p>
+
+<div class="radio-group">
+
+<label>
+<input type="radio" name="refueled" value="no" checked>
+No
+</label>
+
+<label>
+<input type="radio" name="refueled" value="yes">
+Yes
+</label>
+
+</div>
+
+<div id="result"></div>
+
+<p id="today"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

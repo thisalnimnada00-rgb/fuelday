@@ -1,0 +1,15 @@
+{
+"name": "Fuel Day Checker",
+"short_name": "FuelDay",
+"start_url": ".",
+"display": "standalone",
+"background_color": "#0b0b0b",
+"theme_color": "#ffcc00",
+"icons":[
+{
+"src":"icon.png",
+"sizes":"192x192",
+"type":"image/png"
+}
+]
+}
